@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there👋, I'm Subhashree
 
-<!--
-**Subhashree-outr/Subhashree-outr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+- 💡Intrested in Python,C and Open Source
+- 🌱 I’m currently exploring DSA,Git/GitHub,Game dev and small projects.
+- 🚀Goal: Build cool beginner projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 📫 How to reach me: email-subhashreejalasutra@gmail.com
+- 😄 Pronouns: she/her
+- ⚡ Fun fact: AMBIGUISED soul
+
+---
+
+🔦Technologies & tools
+
+-Languages: C,Python,C++(learning)
+
+
+-Tools: Git,GitHub,VS Code
